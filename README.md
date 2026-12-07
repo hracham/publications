@@ -10,7 +10,7 @@
 
 - [Գիտական հոդվածներ](publications.md#journal-articles--գիտական-հոդվածներ) — մատրից-ֆունկցիաների ֆակտորիզացիա, Հանկելի օպերատորներ և Ռիմանի եզրային խնդիրներ։
 - [Ատենախոսություն](publications.md#dissertation--ատենախոսություն) — մերոմորֆ մատրից-ֆունկցիաների ֆակտորիզացիա։
-- Ուսումնամեթոդական աշխատանքներ — բաժինը կլրացվի համապատասխան նյութերի տրամադրման դեպքում։
+- [Ուսումնամեթոդական աշխատանքներ](publications.md#teaching-materials--ուսումնամեթոդական-աշխատանքներ) — ՀՊՏՀ բարձրագույն մաթեմատիկայի մեթոդական ցուցումներ, ստուգողական և անհատական աշխատանքներ։
 
 [Հրապարակումների ամբողջական հասանելի ցանկը](publications.md)
 
@@ -22,7 +22,7 @@ This repository collects the author's scientific and educational publications, i
 
 - [Research articles](publications.md#journal-articles--գիտական-հոդվածներ) — matrix-function factorization, Hankel operators and Riemann boundary value problems.
 - [Dissertation](publications.md#dissertation--ատենախոսություն) — factorization of meromorphic matrix functions.
-- Educational and methodological publications — to be added when the relevant materials are available.
+- [Educational and methodological publications](publications.md#teaching-materials--ուսումնամեթոդական-աշխատանքներ) — ASUE higher mathematics guidelines, assessment and individual assignments.
 
 [View the bibliography](publications.md)
 
