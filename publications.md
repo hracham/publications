@@ -34,19 +34,19 @@ Bibliography compiled from publicly accessible scholarly sources. This is a work
    - *Methodological Guidelines and Assessment Assignments for the Higher Mathematics Course, Part II*.
    - Reported by the author; coauthors confirmed by the author; publication year, pagination and independent catalog reference remain to be verified. / II մասի առկայությունը հաստատել է հեղինակը. համահեղինակների ցանկը հաստատել է հեղինակը, իսկ տարեթիվը, էջաքանակը և առանձին մատենագիտական աղբյուրը ենթակա են ճշտման։
 
-9. Մ. Լ. Աղալովյան, Հ. Ա. Ամիրջանյան. **Բարձրագույն մաթեմատիկայի դասընթացի անհատական աշխատանքների առաջադրանքներ և մեթոդական ցուցումներ**. «Տնտեսագետ», 2017, 55 էջ։ ՀՊՏՀ / ASUE.
-   - M. L. Aghalovyan, H. A. Amirjanyan. *Individual Assignments and Methodological Guidelines for the Higher Mathematics Course*. Tntesaget, 2017, 55 pp.
+9. Մ. Լ. Աղալովյան, Հ. Ա. Ամիրջանյան. **[Բարձրագույն մաթեմատիկայի դասընթացի անհատական աշխատանքների առաջադրանքներ և մեթոդական ցուցումներ (I մաս)](https://drive.google.com/file/d/10kisxg9M8-P-Zf-A92KbXeNyBvF52-l_/view?usp=drivesdk)**. «Տնտեսագետ», 2017, 55 էջ։ ՀՊՏՀ / ASUE.
+   - M. L. Aghalovyan, H. A. Amirjanyan. *[Individual Assignments and Methodological Guidelines for the Higher Mathematics Course, Part I](https://drive.google.com/file/d/10kisxg9M8-P-Zf-A92KbXeNyBvF52-l_/view?usp=drivesdk)*. Tntesaget, 2017, 55 pp.
    - [Bibliographic reference in the course reading list / Գրականության ցանկ](https://www.scribd.com/document/606242743).
 
-10. Մ. Լ. Աղալովյան, Հ. Ա. Ամիրջանյան. **Բարձրագույն մաթեմատիկայի դասընթացի անհատական աշխատանքների առաջադրանքներ և մեթոդական ցուցումներ (II մաս)**. ՀՊՏՀ / ASUE.
-    - M. L. Aghalovyan, H. A. Amirjanyan. *Individual Assignments and Methodological Guidelines for the Higher Mathematics Course, Part II*.
+10. Մ. Լ. Աղալովյան, Հ. Ա. Ամիրջանյան. **[Բարձրագույն մաթեմատիկայի դասընթացի անհատական աշխատանքների առաջադրանքներ և մեթոդական ցուցումներ (II մաս)](https://drive.google.com/file/d/10AY0ma6py1k4dnejorr3_5jcOhOtkfn_/view?usp=drivesdk)**. ՀՊՏՀ / ASUE.
+    - M. L. Aghalovyan, H. A. Amirjanyan. *[Individual Assignments and Methodological Guidelines for the Higher Mathematics Course, Part II](https://drive.google.com/file/d/10AY0ma6py1k4dnejorr3_5jcOhOtkfn_/view?usp=drivesdk)*.
     - Authorship and existence reported by the author; year, exact title-page data and catalog record pending verification. / Հեղինակները և II մասի առկայությունը հաստատել է հեղինակը. հրատարակման տվյալները ենթակա են ճշտման։
 
-**PDF versions from the author's archive / Հեղինակի արխիվի PDF տարբերակները:** [I մաս / Part I (2019 filename)](https://drive.google.com/file/d/10kisxg9M8-P-Zf-A92KbXeNyBvF52-l_/view?usp=drivesdk) · [II մաս / Part II (2020 filename)](https://drive.google.com/file/d/10AY0ma6py1k4dnejorr3_5jcOhOtkfn_/view?usp=drivesdk). The exact correspondence to the bibliographic entries and title-page authors remains to be verified. Drive viewing access is currently restricted pending the owner's public viewer setting. / Համապատասխանությունը մատենագիտական գրառումներին և տիտղոսաթերթի հեղինակները դեռ պետք է ճշտել։ Դիտման հասանելիությունը ներկայում սահմանափակ է՝ մինչև սեփականատիրոջ կողմից դիտման թույլտվության տրամադրումը։
+For entries 9–10, title links point directly to candidate PDF versions from the author's archive (filenames dated 2019 and 2020); exact edition and title-page authors have not yet been verified. Drive access is currently restricted. / 9–10 կետերի վերնագրերն անմիջապես բացում են հեղինակի արխիվի հավանական PDF տարբերակները (2019 և 2020 անվանումներով)։ Հրատարակության և տիտղոսաթերթի տվյալները դեռ պետք է ճշտել։ Drive-ի դիտման հասանելիությունը ներկայում սահմանափակ է։
 
 For entries 3–5, independent article pages or full texts have not yet been located. / 3–5 հոդվածների առանձին ամբողջական տեքստերը դեռ չեն գտնվել։
 
-English titles are descriptive translations. The linked reading list is bibliographic evidence, not the full text of the books. Two candidate PDF copies are linked above; the remaining copies have not yet been located. / Անգլերեն վերնագրերը թարգմանություններ են։ Գրականության ցանկի հղումները մատենագիտական հիշատակումներ են, իսկ հեղինակի արխիվի երկու PDF-ները ներկայացված են վերևում։
+English titles are descriptive translations. The linked reading list is bibliographic evidence, not the full text of the books. Two candidate PDF copies are linked directly from the titles in entries 9–10; the remaining copies have not yet been located. / Անգլերեն վերնագրերը թարգմանություններ են։ Գրականության ցանկի հղումները մատենագիտական հիշատակումներ են, իսկ հեղինակի արխիվի երկու PDF-ները ներկայացված են վերևում։
 
 ## Author disambiguation | Հեղինակների տարբերակում
 
