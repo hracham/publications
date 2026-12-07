@@ -1,4 +1,4 @@
-# Scientific publications | Գիտական հրապարակումներ
+# Publications | Հրապարակումներ
 
 **Հրաչյա Ամիրջանյան — Hrachya Amirjanyan**
 
@@ -34,6 +34,28 @@ For entries 3–5, independent article pages or full texts have not yet been loc
 
 - [Journal record and PDF](https://armjmath.sci.am/index.php/ajm/article/view/64)
 - [ELIB catalog](https://elib.am/book_details/o-faktorizacii-meromorfnyh-matric-funkcij)
+
+## Teaching materials | Ուսումնամեթոդական աշխատանքներ
+
+Armenian State University of Economics (ASUE) / Հայաստանի պետական տնտեսագիտական համալսարան (ՀՊՏՀ).
+
+### Methodological guidelines and assessment assignments | Մեթոդական ցուցումներ և ստուգողական աշխատանքներ
+
+1. Մ. Լ. Աղալովյան, Մ. Հ. Մուրադյան, Հ. Ա. Ամիրջանյան. **Բարձրագույն մաթեմատիկայի դասընթացի մեթոդական ցուցումներ և ստուգողական աշխատանքներ (I մաս)**. Երևան, 2018.
+   - M. L. Aghalovyan, M. H. Muradyan, H. A. Amirjanyan. *Methodological Guidelines and Assessment Assignments for the Higher Mathematics Course, Part I*. Yerevan, 2018.
+   - [Bibliographic reference in the course reading list / Գրականության ցանկ](https://www.scribd.com/document/606242743).
+
+2. **Բարձրագույն մաթեմատիկայի դասընթացի մեթոդական ցուցումներ և ստուգողական աշխատանքներ (II մաս)**.
+   - *Methodological Guidelines and Assessment Assignments for the Higher Mathematics Course, Part II*.
+   - Reported by the author; exact coauthor list, publication year, pagination and independent catalog reference remain to be verified. / II մասի առկայությունը հաստատել է հեղինակը. համահեղինակների ճշգրիտ ցանկը, տարեթիվը, էջաքանակը և առանձին մատենագիտական աղբյուրը ենթակա են ճշտման։
+
+### Individual assignments | Անհատական աշխատանքներ
+
+3. Մ. Լ. Աղալովյան, Հ. Ա. Ամիրջանյան. **Բարձրագույն մաթեմատիկայի դասընթացի անհատական աշխատանքների առաջադրանքներ և մեթոդական ցուցումներ**. «Տնտեսագետ», 2017, 55 էջ։
+   - M. L. Aghalovyan, H. A. Amirjanyan. *Individual Assignments and Methodological Guidelines for the Higher Mathematics Course*. Tntesaget, 2017, 55 pp.
+   - [Bibliographic reference in the course reading list / Գրականության ցանկ](https://www.scribd.com/document/606242743).
+
+English titles are descriptive translations. The linked reading list is bibliographic evidence, not the full text of the books. Full-text copies have not been located. / Անգլերեն վերնագրերը թարգմանություններ են։ Հղումը մատենագիտական հիշատակում է, ոչ թե գրքերի ամբողջական տեքստը։
 
 ## Author disambiguation | Հեղինակների տարբերակում
 
